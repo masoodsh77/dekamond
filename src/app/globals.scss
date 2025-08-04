@@ -1,0 +1,22 @@
+@font-face {
+  font-family: "dana-fanum";
+  src: url("/fonts/dana-fanum-regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+}
+
+html {
+  margin: 0;
+  padding: 0;
+
+  body {
+    margin: 0;
+    padding: 0;
+    direction: rtl;
+
+    #root {
+      margin: 0;
+      padding: 0;
+    }
+  }
+}
